@@ -1,0 +1,97 @@
+// Fictional demonstration content. Replace it with verified, client-approved details.
+export const templates = [
+  {
+    id: 'wealth', name:'Saanjh Wealth', initials:'SW', category:'Mutual fund distribution', design:'Forest & gold editorial', theme:'wealth',
+    tagline:'Make room for your financial future.', eyebrow:'A clearer way to start', summary:'Understand the choices, define your goals and build a disciplined investing journey at your own pace.',
+    visualLabel:'YOUR GOALS, ONE STEP AT A TIME', visualNote:'Illustrative planning journey · not performance data',
+    primary:'Explore our approach', secondary:'View services',
+    introTitle:'Clarity before commitment.', intro:'A thoughtful financial website should make the first conversation easier, not more complicated. Our sample approach starts with questions and simple explanations.',
+    nav:['Home','About','Services','Resources','Contact'],
+    aboutTitle:'A human approach to financial conversations.', about:'Saanjh is a fictional mutual fund distribution brand. This design makes room for a verified team profile, registration details, distributor remuneration and client service information.',
+    principles:[['Understand first','Start with goals, time horizon and comfort with market risk.'],['Explain clearly','Help visitors understand product categories and read relevant documents.'],['Keep information current','Use verified details, review disclosures periodically and avoid return promises.']],
+    serviceTitle:'Your starting points',
+    services:[['01','Goal-planning discussion','Explore the priorities and time horizon you want to discuss with a distributor.'],['02','SIP education','Learn how systematic investing works, including the potential for loss.'],['03','Mutual fund information','Understand fund categories and where to find scheme documents.'],['04','Investor service assistance','Provide verified contact routes for routine account and service questions.'],['05','Document guidance','Find appropriate links for scheme information and mandatory disclosures.'],['06','Periodic conversations','Make space for a review of goals and circumstances.']],
+    resources:[['What is a SIP?','A systematic investment plan is an investing method, not a guarantee of returns.'],['Risk and time horizon','Investment values can fluctuate. Consider the possibility of losses and the time you have available.'],['Read scheme documents','Verify official scheme information and relevant disclosures before any decision.']],
+    faq:[['Are returns guaranteed?','No. Mutual fund investments are subject to market risks. Read all scheme-related documents carefully.'],['Is this investment advice?','No. This is a fictional website template and does not provide personalized investment recommendations.'],['What should be checked before launch?','Verify distributor identity, ARN/EUIN as applicable, registration validity, commission and risk disclosures, and current compliance obligations with the client’s reviewer.']],
+    contactTitle:'Start with a conversation.', contactIntro:'This fictional site demonstrates a contact layout only. Do not submit personal or financial information.',
+    address:'Verified office address goes here', hours:'Verified office hours go here',
+    disclosure:'Mutual fund investments are subject to market risks, read all scheme related documents carefully. Fictional demo; no actual distributor registration, investment recommendation, product offer or return projection.',
+    checks:['Confirm the legal name, registration and ARN/EUIN as applicable; obtain approval from the distributor’s compliance reviewer.','Verify current SEBI/AMFI circulars, role description, commissions, disclosures and scheme links.','Never use guarantee language or unverified performance claims.']
+  },
+  {
+    id:'clinic',name:'Asterwell Clinic',initials:'AC',category:'Clinic & healthcare',design:'Calm teal & porcelain',theme:'clinic',
+    tagline:'Care begins with being heard.',eyebrow:'A welcoming first step',summary:'An accessible, easy-to-navigate clinic experience designed to help patients find practical information before their visit.',
+    visualLabel:'YOUR VISIT, MADE CLEAR',visualNote:'Sample interface · not a real appointment system',
+    primary:'Plan a visit',secondary:'Explore care areas',
+    introTitle:'Make the next step easier.',intro:'Help patients navigate services, understand the practice and find the right contact route. The site is designed around clarity and accessibility.',
+    nav:['Home','About','Care areas','Patient info','Contact'],
+    aboutTitle:'A calm, clear experience for every patient.',about:'Asterwell is a fictional clinic. The starter design reserves space for approved practitioner biographies, genuine professional qualifications and verified facility information.',
+    principles:[['Friendly information','Use readable, plain-language information to help patients prepare for a visit.'],['Respect privacy','Avoid collecting health information through a general website contact form.'],['Verified practice details','Publish only the services, credentials and accessibility information confirmed by the clinic.']],
+    serviceTitle:'Explore care information',
+    services:[['01','General consultations','Space for verified general practice services and appropriate appointment guidance.'],['02','Preventive care information','Patient-friendly information about clinic-approved preventive services.'],['03','Follow-up visits','Practical guidance about arranging follow-up consultations.'],['04','Wellness conversations','Clinic-approved information about support available at the practice.'],['05','Patient support','A clear place for practical questions about reception, accessibility and visit logistics.'],['06','Referral information','A section for verified referral pathways and contact arrangements.']],
+    resources:[['Before your visit','Bring the documents and medication information the clinic asks you to provide. Do not share them on this public demo.'],['Accessibility','A place to list verified accessibility facilities and contact options.'],['Appointment process','Explain actual booking and cancellation procedures after the clinic has reviewed them.']],
+    faq:[['Can I book here?','No. This is a demonstration, not a working booking system.'],['What if I need urgent medical help?','Seek appropriate local emergency assistance. This demo is not monitored.'],['Can I share medical records?','No. Never submit confidential medical details through this demonstration.']],
+    contactTitle:'Make your next visit easier.',contactIntro:'This example is not a real clinic. It does not arrange appointments or collect health data.',
+    address:'Verified clinic address goes here',hours:'Verified clinic hours go here',
+    disclosure:'Fictional clinic demo. No medical advice, diagnosis, treatment, appointment or guarantee is offered.',
+    checks:['Verify practitioner identities, licenses, permitted credentials and actual service offerings.','Review applicable healthcare advertising rules and patient privacy requirements; do not imply outcomes or use unapproved testimonials.','Keep emergency routing separate, and use a properly approved appointment or contact system.']
+  },
+  {
+    id:'cafe',name:'Mitti & Mugs',initials:'MM',category:'Local café & hospitality',design:'Terracotta & warm cream',theme:'cafe',
+    tagline:'Slow mornings. Good company.',eyebrow:'Your neighbourhood pause',summary:'A welcoming destination for a small coffee shop, bakery or local hospitality business. Browse a sample menu and imagine your next favourite corner.',
+    visualLabel:'A LITTLE GOODNESS IN EVERY DAY',visualNote:'Original illustration · sample café identity',
+    primary:'Explore the sample menu',secondary:'Plan a visit',
+    introTitle:'A little ritual, made yours.',intro:'This template is designed to tell a local business story with personality, showcase signature offerings and help visitors plan a visit.',
+    nav:['Home','Our story','Menu','Visit guide','Contact'],
+    aboutTitle:'Made for the simple moments.',about:'Mitti & Mugs is an imaginary neighbourhood café, created as a design starter. Replace the sample menu, story and venue details with the genuine experience your business offers.',
+    principles:[['A warm welcome','Share the people and values behind the counter.'],['Thoughtful offerings','Present the menu with transparent, current information.'],['An easy visit','Make real opening times, access and directions easy to find.']],
+    serviceTitle:'Sample menu highlights',
+    services:[['01','Filter coffee','A classic coffee-inspired menu entry. Add the real ingredients, size and pricing.'],['02','Iced latte','A sample chilled coffee category. Replace with actual menu information.'],['03','Cocoa & chai','Space for comforting non-coffee drinks.'],['04','Fresh bakes','Showcase verified pastry, bread or snack offerings.'],['05','Seasonal specials','Highlight genuine seasonal availability after confirming the details.'],['06','Small gatherings','Use this section for approved group seating or event information.']],
+    resources:[['Your visit','Add the verified location, opening hours and reservation policy.'],['Dietary information','Publish accurate ingredient and allergen information reviewed by the business.'],['Special occasions','Explain genuine private-event or pickup arrangements if offered.']],
+    faq:[['Is this a real menu?','No. All items are fictional example content.'],['Can I order online?','Not in this static demo. An actual ordering solution would need separate integration.'],['Are prices included?','No. Add the real business’s verified prices and taxes before publishing.']],
+    contactTitle:'Come find your corner.',contactIntro:'Demo contact and visit layout. There is no physical venue, reservation or order system.',
+    address:'Verified café address goes here',hours:'Verified opening hours go here',
+    disclosure:'Fictional café template. Menu entries are illustrative; availability, allergens, prices and ordering details require client verification.',
+    checks:['Confirm actual menu, availability, prices, taxes and ingredient/allergen details.','Replace illustrative contact and venue information with verified business details.','Integrate ordering/reservations only with an approved actual provider if requested.']
+  },
+  {
+    id:'studio',name:'Northline Studio',initials:'NS',category:'Professional services',design:'Ink, lavender & amber',theme:'studio',
+    tagline:'Make the complex feel clear.',eyebrow:'Independent thinking. Practical design.',summary:'A contemporary, considered presence for a consultancy, creative practice or professional firm. Present your capabilities without jargon.',
+    visualLabel:'FROM QUESTION TO CLARITY',visualNote:'Concept diagram · illustrative only',
+    primary:'Explore our capabilities',secondary:'Meet the practice',
+    introTitle:'Built for considered decisions.',intro:'An editorial layout with focused service content, clear positioning and space for qualified case studies. Show how you think, not just what you deliver.',
+    nav:['Home','About','Capabilities','Insights','Contact'],
+    aboutTitle:'Thoughtful work, transparent process.',about:'Northline Studio is a fictional professional practice. Customize this story with approved credentials, actual expertise, working style and authentic team information.',
+    principles:[['Listen carefully','Frame the real problem before moving into solutions.'],['Make it practical','Use simple language and communicate the next step.'],['Stay accountable','Describe the genuine scope of services and honest boundaries.']],
+    serviceTitle:'What a practice can offer',
+    services:[['01','Discovery workshops','A sample capability for understanding an organisation’s priorities.'],['02','Strategy development','Explain the actual planning or advisory services offered by the client.'],['03','Design direction','Present a genuine process for visual or strategic development.'],['04','Research synthesis','Show how approved information is gathered and interpreted.'],['05','Project coordination','Outline verified project support and collaboration arrangements.'],['06','Ongoing support','Specify the genuine maintenance or retainer scope.']],
+    resources:[['A better project brief','A clear brief identifies objectives, constraints, stakeholders and the next decision.'],['A practical first conversation','Outline what the prospective client should bring to an initial discussion.'],['Project review','Use this area for approved, factual case notes instead of unverified results.']],
+    faq:[['Who is this designed for?','Independent consultants, creative practices and professional service businesses.'],['Can I add case studies?','Yes, once the client has verified the facts and obtained the right permissions.'],['Do I need a backend?','No for the starter. Advanced scheduling, payment or account features need separate work.']],
+    contactTitle:'Start with a clear brief.',contactIntro:'A sample project inquiry layout. No details are transmitted and no professional engagement is created.',
+    address:'Verified studio location goes here',hours:'Verified working hours go here',
+    disclosure:'Fictional professional-services demo. No actual credentials, client results or services are represented.',
+    checks:['Verify professional titles, credentials and any sector-specific advertising requirements.','Use genuine client-approved case studies and only authorized logos.','Agree the services, scope and inquiry method before launch.']
+  },
+  {
+    id:'creator',name:'Avi Creative',initials:'AV',category:'Creator, coach & consultant',design:'Violet, blush & bright lime',theme:'creator',
+    tagline:'Ideas worth showing up for.',eyebrow:'A space to share your perspective',summary:'A lively portfolio starter for an independent creator, consultant or educator. Tell your story, show what you make and guide your audience to the next step.',
+    visualLabel:'MAKE • SHARE • CONNECT',visualNote:'Original graphic · fictional creator identity',
+    primary:'Explore the work',secondary:'Learn about the creator',
+    introTitle:'Create a home for your ideas.',intro:'Move beyond disconnected social profiles with a thoughtful page for your story, creative offerings and approved resources.',
+    nav:['Home','My story','Offerings','Notes','Contact'],
+    aboutTitle:'A voice, a point of view, a place to share it.',about:'Avi Creative is a fictional personal brand. Replace the story with the creator’s real background, verified work, relevant credentials and approved imagery.',
+    principles:[['Make it personal','Use the creator’s genuine tone, story and personality.'],['Show meaningful work','Feature real authorized content without overstating results.'],['Keep the conversation open','Offer clear public contact routes and honest next steps.']],
+    serviceTitle:'Creative offerings',
+    services:[['01','Content collaborations','Space for genuine partnership formats and content scope.'],['02','Creative consulting','Outline the services the creator is qualified and able to provide.'],['03','Workshops','List approved workshop topics, dates and availability when confirmed.'],['04','Digital resources','Describe genuine resources or educational content.'],['05','Speaking & appearances','Publish verified speaking information and inquiry instructions.'],['06','Community stories','Share approved stories and content with the necessary permissions.']],
+    resources:[['Find a consistent voice','Choose a topic you understand, a purpose and the people you want to reach.'],['Plan one useful piece','Start with one audience question and answer it clearly.'],['Build a portfolio','Save the work you’re authorized to share and add context for visitors.']],
+    faq:[['Is this a real creator portfolio?','No. The name and all content are sample material.'],['Can I sell courses?','This starter can present courses, but checkout and access control are separate integrations.'],['Can I link to social profiles?','Yes. Add verified social links to the client’s own profiles before launch.']],
+    contactTitle:'Let’s make something thoughtful.',contactIntro:'A sample contact layout. It does not send inquiries, reserve sessions or collect personal data.',
+    address:'Verified public contact location goes here',hours:'Verified availability goes here',
+    disclosure:'Fictional creator template. No actual creator credentials, results, paid endorsement or coaching outcome is claimed.',
+    checks:['Verify profile, credentials and actual offerings; disclose sponsored content appropriately.','Get permission for images, testimonials, collaborators and portfolio material.','Add only verified public links and an approved contact method.']
+  }
+];
+
+// Demo pages intentionally contain no actual public contact information.
+// Customize the selected template for real delivery, then review every page.
+export const pageKeys=['home','about','services','resources','contact'];

@@ -1,0 +1,49 @@
+---
+const {theme}=Astro.props;
+---
+<div class:list={['illustration',theme]} aria-hidden="true">
+{theme==='wealth' && <svg viewBox="0 0 520 380" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect x="0" y="0" width="520" height="380" rx="28" fill="#163c32"/>
+<circle cx="420" cy="68" r="92" fill="#244e40"/><circle cx="420" cy="68" r="65" stroke="#d8be79" stroke-opacity=".45"/>
+<path d="M84 204H436" stroke="#8cbd9f" stroke-opacity=".5" stroke-dasharray="4 7"/>
+<rect x="50" y="40" width="164" height="54" rx="27" fill="#f1e6cb"/><text x="132" y="73" fill="#173c32" font-size="15" text-anchor="middle" font-family="system-ui" font-weight="700">Your priorities</text>
+<g fill="#2a5846" stroke="#d8be79" stroke-width="1.5"><circle cx="84" cy="204" r="42"/><circle cx="201" cy="204" r="42"/><circle cx="318" cy="204" r="42"/><circle cx="435" cy="204" r="42"/></g>
+<g fill="none" stroke="#f6db8a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M67 194h34v22H67zM84 194v22M184 191h34v27h-34zM190 198h22m-22 7h15m-15 7h10M304 217v-21h27v21m-20-21v-7h13v7M418 204a17 17 0 1 1 6 13m-6-13v-10m0 10h10"/></g>
+<g fill="#d8e8dd" font-size="12" letter-spacing="1" font-family="system-ui" text-anchor="middle"><text x="84" y="270">LEARN</text><text x="201" y="270">PLAN</text><text x="318" y="270">REVIEW</text><text x="435" y="270">ADAPT</text></g>
+<path d="M53 308h414" stroke="#8cbd9f" stroke-opacity=".25"/><text x="260" y="338" fill="#d8e8dd" font-family="system-ui" font-size="12" text-anchor="middle">An ongoing conversation, not a return chart.</text>
+</svg>}
+{theme==='clinic' && <svg viewBox="0 0 520 380" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="520" height="380" rx="28" fill="#d9eee9"/><circle cx="385" cy="127" r="143" fill="#b8e0d7"/>
+<path d="M0 286 Q120 190 260 300T520 275V380H0Z" fill="#b2dcd2"/>
+<rect x="65" y="46" width="252" height="286" rx="23" fill="#fff"/><rect x="85" y="70" width="212" height="64" rx="12" fill="#e8f5f1"/>
+<circle cx="113" cy="101" r="17" fill="#1f766c"/><path d="M113 92v18m-9-9h18" stroke="#fff" stroke-width="3" stroke-linecap="round"/><rect x="147" y="88" width="106" height="8" rx="4" fill="#6aa79e"/><rect x="147" y="104" width="74" height="6" rx="3" fill="#b5d8d0"/>
+<rect x="85" y="151" width="212" height="46" rx="9" fill="#f1f5f3"/><rect x="100" y="167" width="130" height="6" rx="3" fill="#88b6b0"/><circle cx="271" cy="174" r="7" fill="#72a79e"/>
+<rect x="85" y="207" width="212" height="46" rx="9" fill="#f1f5f3"/><rect x="100" y="223" width="98" height="6" rx="3" fill="#88b6b0"/><circle cx="271" cy="230" r="7" fill="#72a79e"/>
+<rect x="85" y="268" width="212" height="44" rx="10" fill="#1f766c"/><text x="191" y="295" font-family="system-ui" font-weight="600" font-size="13" text-anchor="middle" fill="#fff">Patient information</text>
+<circle cx="390" cy="193" r="68" fill="#f9fcfb"/><path d="M390 152v82m-41-41h82" stroke="#3a9488" stroke-width="18" stroke-linecap="round"/><path d="M386 291c32-38 66-44 94-54m-66 64c11-16 25-25 38-28" stroke="#79afa2" stroke-width="3" stroke-linecap="round"/>
+</svg>}
+{theme==='cafe' && <svg viewBox="0 0 520 380" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="520" height="380" rx="28" fill="#e9c8a5"/><path d="M0 295H520V380H0z" fill="#c68d67"/>
+<circle cx="270" cy="178" r="144" fill="#f1dcc4"/><circle cx="269" cy="180" r="119" stroke="#ad6046" stroke-width="1.8" stroke-dasharray="2 6"/>
+<ellipse cx="264" cy="299" rx="166" ry="26" fill="#97715c" opacity=".3"/><ellipse cx="250" cy="279" rx="125" ry="29" fill="#f4e7d8"/><ellipse cx="250" cy="278" rx="97" ry="20" stroke="#ae7257" stroke-width="2"/>
+<path d="M168 139H332V221C332 255 302 278 250 278S168 255 168 221V139Z" fill="#faf1e4"/><path d="M332 166h22c49 0 43 60 0 60h-22" stroke="#faf1e4" stroke-width="18"/><ellipse cx="250" cy="140" rx="82" ry="24" fill="#ab7756"/><ellipse cx="250" cy="141" rx="68" ry="18" fill="#6e412f"/><path d="M220 142c8-19 36-20 44 0 13-18 35-10 30 5-8 15-39 8-44 1-10 11-31 11-30-6" fill="#daba94"/>
+<path d="M222 99c-23-25 22-33 2-58m37 58c-23-25 22-33 2-58m37 58c-23-25 22-33 2-58" stroke="#956249" stroke-width="3" stroke-linecap="round" opacity=".65"/>
+<path d="M59 284c20-32 38-43 73-45-8 33-34 51-73 45zM420 91c-38-8-60-33-64-68 34 6 57 30 64 68z" fill="#728264"/>
+<circle cx="77" cy="74" r="7" fill="#ae7257"/><circle cx="451" cy="159" r="7" fill="#ae7257"/>
+</svg>}
+{theme==='studio' && <svg viewBox="0 0 520 380" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="520" height="380" rx="28" fill="#262b3e"/><path d="M52 0V380M104 0V380M156 0V380M208 0V380M260 0V380M312 0V380M364 0V380M416 0V380M468 0V380M0 52H520M0 104H520M0 156H520M0 208H520M0 260H520M0 312H520M0 364H520" stroke="#d8d7f3" opacity=".08"/>
+<rect x="47" y="55" width="174" height="136" rx="16" fill="#bebaf5"/><circle cx="134" cy="122" r="42" fill="#dddafa"/><path d="M113 122h42m-21-21v42" stroke="#49465a" stroke-width="3"/>
+<rect x="299" y="55" width="174" height="136" rx="16" fill="#f0c475"/><path d="M330 158l35-52 29 26 44-47" stroke="#5f4730" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="330" cy="158" r="7" fill="#5f4730"/><circle cx="365" cy="106" r="7" fill="#5f4730"/><circle cx="394" cy="132" r="7" fill="#5f4730"/><circle cx="438" cy="85" r="7" fill="#5f4730"/>
+<path d="M221 123h78m-10-10 10 10-10 10M387 191v35H261v26" stroke="#dbd6f8" stroke-width="2" stroke-dasharray="5 6" stroke-linecap="round"/>
+<rect x="155" y="244" width="210" height="84" rx="12" fill="#f1f0fa"/><text x="260" y="278" text-anchor="middle" fill="#343449" font-family="system-ui" font-size="14" font-weight="600">Clear next steps</text><path d="M192 298h136" stroke="#b4adce" stroke-width="4" stroke-linecap="round"/>
+<g fill="#e8e5fc" font-family="system-ui" font-size="11"><text x="47" y="212">01 / UNDERSTAND</text><text x="299" y="212">02 / DEVELOP</text><text x="155" y="349">03 / SIMPLIFY</text></g>
+</svg>}
+{theme==='creator' && <svg viewBox="0 0 520 380" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="520" height="380" rx="28" fill="#e5d8ff"/><circle cx="469" cy="65" r="98" fill="#faf1ff"/><path d="M29 355c100-83 230-57 332-112 83-45 121-98 159-172v309H29z" fill="#c2b0f6"/>
+<g transform="rotate(-8 190 180)"><rect x="60" y="52" width="230" height="264" rx="23" fill="#3b2569"/><rect x="79" y="70" width="192" height="149" rx="13" fill="#d8c1fc"/><circle cx="175" cy="145" r="49" fill="#a683e4"/><path d="M162 121l34 24-34 24z" fill="#fff"/><rect x="79" y="235" width="127" height="11" rx="5.5" fill="#f3eafa"/><rect x="79" y="256" width="163" height="7" rx="3.5" fill="#b9a4e6"/><rect x="79" y="278" width="88" height="19" rx="9.5" fill="#d4f589"/></g>
+<g transform="rotate(8 377 194)"><rect x="291" y="107" width="180" height="194" rx="20" fill="#fff8fd"/><rect x="307" y="123" width="148" height="103" rx="10" fill="#f5b4c8"/><path d="M316 212l35-45 29 21 25-35 43 59" stroke="#99486c" stroke-width="3" stroke-linejoin="round"/><rect x="307" y="239" width="95" height="9" rx="4.5" fill="#8064ab"/><rect x="307" y="258" width="130" height="7" rx="3.5" fill="#d8c4ed"/></g>
+<path d="M380 50v43m-22-21h44M51 305v30m-15-15h30" stroke="#653c9f" stroke-width="3" stroke-linecap="round"/>
+<circle cx="451" cy="330" r="20" fill="#d4f589"/><path d="m443 330 5 5 10-12" stroke="#3b2569" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>}
+</div>
